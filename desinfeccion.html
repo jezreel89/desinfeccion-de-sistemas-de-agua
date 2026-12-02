@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Desinfección de Sistemas de Agua</title>
+
+<meta name="description"
+content="Limpieza y desinfección profesional de cisternas, tinacos y sistemas de agua.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+:root{
+--primary:#005baa;
+--secondary:#00b5ff;
+--dark:#00254a;
+--light:#f4fbff;
+--white:#ffffff;
+--whatsapp:#25D366;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--light);
+overflow-x:hidden;
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+z-index:1000;
+
+background:rgba(255,255,255,.88);
+
+backdrop-filter:blur(15px);
+
+border-bottom:
+1px solid rgba(255,255,255,.3);
+
+box-shadow:
+0 10px 20px rgba(0,0,0,.06);
+}
+
+.navbar{
+
+max-width:1400px;
+margin:auto;
+
+padding:15px 25px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo{
+
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:120px;
+}
+
+.logo-text h2{
+
+font-size:1.2rem;
+font-weight:800;
+
+line-height:1.2;
+
+color:var(--dark);
+}
+
+.logo-text p{
+
+font-size:.9rem;
+color:var(--secondary);
+
+font-weight:600;
+}
+
+.menu{
+
+display:flex;
+gap:25px;
+}
+
+.menu a{
+
+text-decoration:none;
+color:var(--dark);
+
+font-weight:600;
+transition:.3s;
+}
+
+.menu a:hover{
+color:var(--secondary);
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+<div class="water-refract"></div>
+min-height:100vh;
+
+background:
+
+linear-gradient(
+rgba(0,35,80,.72),
+rgba(0,35,80,.82)
+),
+
+url("https://images.unsplash.com/photo-1548839140-29a749e1cf4d?q=80&w=2400");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+padding:180px 20px 120px;
+
+position:relative;
+overflow:hidden;
+}
+
+.hero-content{
+
+max-width:1100px;
+color:white;
+
+animation:
+fadeUp 1.2s ease-out;
+}
+
+.hero-logo img{
+
+width:280px;
+margin-bottom:25px;
+
+filter:
+drop-shadow(
+0 0 30px rgba(255,255,255,.35)
+);
+
+animation:
+floatLogo 4s ease-in-out infinite;
+}
+
+.hero h1{
+
+font-size:4rem;
+font-weight:800;
+
+line-height:1.1;
+
+margin-bottom:20px;
+}
+
+.hero p{
+
+font-size:1.15rem;
+line-height:1.8;
+
+margin-bottom:35px;
+}
+
+.hero-buttons{
+
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+
+justify-content:center;
+}
+
+.water-wave{
+
+position:absolute;
+left:0;
+bottom:0;
+
+width:100%;
+height:100px;
+
+background:
+linear-gradient(
+to top,
+rgba(255,255,255,.95),
+transparent
+);
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
+.btn{
+
+padding:16px 35px;
+
+border-radius:50px;
+
+text-decoration:none;
+font-weight:700;
+
+display:inline-flex;
+align-items:center;
+gap:10px;
+
+transition:.35s ease;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.btn-whatsapp{
+
+background:var(--whatsapp);
+color:white;
+}
+
+.btn-call{
+
+background:var(--secondary);
+color:white;
+}
+
+/* ===========================
+SECTIONS
+=========================== */
+
+.section{
+padding:100px 20px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.title h2{
+
+font-size:2.8rem;
+color:var(--dark);
+}
+
+/* ===========================
+SERVICES
+=========================== */
+
+.grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+}
+
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.08);
+
+transition:.5s ease;
+}
+
+.card:hover{
+
+transform:
+translateY(-12px)
+scale(1.03);
+
+box-shadow:
+0 20px 40px rgba(0,0,0,.15);
+}
+
+.card i{
+
+font-size:3rem;
+color:var(--secondary);
+
+margin-bottom:15px;
+}
+
+.card h3{
+
+margin-bottom:10px;
+color:var(--dark);
+}
+
+/* ===========================
+GALLERY
+=========================== */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(320px,1fr));
+
+gap:25px;
+}
+
+.gallery-item{
+
+position:relative;
+overflow:hidden;
+
+border-radius:25px;
+
+transition:.5s;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.15);
+}
+
+.gallery-item:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 20px 45px rgba(0,0,0,.20);
+}
+
+.gallery-item img{
+
+width:100%;
+height:320px;
+
+object-fit:cover;
+
+transition:.5s;
+}
+
+.gallery-item:hover img{
+transform:scale(1.15);
+}
+
+.gallery-overlay{
+
+position:absolute;
+left:0;
+right:0;
+bottom:0;
+
+padding:25px;
+
+color:black;
+
+background:
+linear-gradient(
+transparent,
+rgba(0,0,0,.9)
+);
+}
+
+/* ===========================
+BENEFITS
+=========================== */
+
+.benefits{
+
+background:
+linear-gradient(
+135deg,
+#005baa,
+#00b5ff
+);
+
+color:white;
+}
+
+.benefits .title h2{
+color:white;
+}
+
+.benefit{
+text-align:center;
+}
+
+.benefit i{
+
+font-size:3.5rem;
+margin-bottom:15px;
+}
+
+/* ===========================
+CONTACT
+=========================== */
+
+.contact-box{
+
+max-width:700px;
+margin:auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ===========================
+CTA
+=========================== */
+
+.cta{
+
+padding:100px 20px;
+
+color:white;
+text-align:center;
+
+background:
+linear-gradient(
+135deg,
+#00b5ff,
+#0084ff
+);
+}
+
+.cta h2{
+
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.cta p{
+margin-bottom:35px;
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+background:var(--dark);
+
+color:white;
+
+text-align:center;
+
+padding:60px 20px;
+}
+
+footer img{
+
+width:180px;
+margin-bottom:20px;
+}
+
+/* ===========================
+WHATSAPP
+=========================== */
+
+.whatsapp-float{
+
+position:fixed;
+
+right:20px;
+bottom:20px;
+
+width:75px;
+height:75px;
+
+border-radius:50%;
+
+background:var(--whatsapp);
+
+color:white;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:36px;
+
+text-decoration:none;
+
+z-index:999;
+
+animation:
+pulseWhats 2s infinite;
+}
+
+/* ===========================
+ANIMATIONS
+=========================== */
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes floatLogo{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-12px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+@keyframes pulseWhats{
+
+0%{
+box-shadow:
+0 0 0 0 rgba(37,211,102,.7);
+}
+
+70%{
+box-shadow:
+0 0 0 20px rgba(37,211,102,0);
+}
+
+100%{
+box-shadow:
+0 0 0 0 rgba(37,211,102,0);
+}
+
+}
+
+.hidden{
+
+opacity:0;
+transform:translateY(40px);
+
+transition:
+all .8s ease;
+}
+
+.show{
+
+opacity:1;
+transform:translateY(0);
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.menu{
+display:none;
+}
+
+.logo img{
+width:80px;
+}
+
+.hero-logo img{
+width:180px;
+}
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+.title h2{
+font-size:2rem;
+}
+
+.cta h2{
+font-size:2rem;
+}
+
+}
+
+</style>
+
+  
+</head>
+
+<body>
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+
+<img src="logo.png" alt="Logo">
+
+<div class="logo-text">
+
+<h2>DESINFECCIÓN DE<br>SISTEMAS DE AGUA</h2>
+
+<p>Agua limpia y libre de bacterias</p>
+
+</div>
+
+</div>
+
+<nav class="menu">
+
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#galeria">Galería</a>
+<a href="#beneficios">Beneficios</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<div class="hero-logo">
+<img src="logo.png" alt="Logo Principal">
+</div>
+
+<h1>
+LIMPIEZA Y DESINFECCIÓN PROFESIONAL DE CISTERNAS Y TINACOS
+</h1>
+
+<p>
+Protegemos la salud de hogares, negocios, escuelas y condominios mediante procesos profesionales de limpieza y desinfección de sistemas de almacenamiento de agua.
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://wa.me/526181530074"
+target="_blank"
+class="btn btn-whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+Cotizar por WhatsApp
+
+</a>
+
+<a href="#contacto"
+class="btn btn-call">
+
+<i class="fas fa-phone"></i>
+Contáctanos
+
+</a>
+
+</div>
+
+</div>
+
+<div class="water-wave"></div>
+
+</section>
+
+<section class="section" id="servicios">
+
+<div class="container">
+
+<div class="title">
+<h2>Nuestros Servicios</h2>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-water"></i>
+<h3>Lavado de Cisternas</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-droplet"></i>
+<h3>Desinfección de Tinacos</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-shield-virus"></i>
+<h3>Aplicación Bactericida</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-faucet"></i>
+<h3>Instalaciones Hidráulicas</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-gears"></i>
+<h3>Válvulas y Flotadores</h3>
+</div>
+
+<div class="card">
+<i class="fas fa-screwdriver-wrench"></i>
+<h3>Mantenimiento Preventivo</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="galeria">
+
+<div class="container">
+
+<div class="title">
+<h2>Trabajos Realizados</h2>
+</div>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img src="trabajo1.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Lavado de Cisterna</h3>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="trabajo2.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Desinfección de Tinaco</h3>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="trabajo3.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Aplicación Bactericida</h3>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="trabajo4.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Antes y Después</h3>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="trabajo5.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Mantenimiento</h3>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="trabajo6.jpg" alt="">
+<div class="gallery-overlay">
+<h3>Trabajo Finalizado</h3>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section benefits" id="beneficios">
+
+<div class="container">
+
+<div class="title">
+<h2>¿Por Qué Elegirnos?</h2>
+</div>
+
+<div class="grid">
+
+<div class="benefit">
+<i class="fas fa-award"></i>
+<h3>Garantía de Calidad</h3>
+</div>
+
+<div class="benefit">
+<i class="fas fa-user-check"></i>
+<h3>Personal Capacitado</h3>
+</div>
+
+<div class="benefit">
+<i class="fas fa-house"></i>
+<h3>Casas y Negocios</h3>
+</div>
+
+<div class="benefit">
+<i class="fas fa-shield-heart"></i>
+<h3>Agua Segura</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contacto">
+
+<div class="container">
+
+<div class="title">
+<h2>Contáctanos</h2>
+</div>
+
+<div class="contact-box">
+
+<h3 style="font-size:2rem;color:#00254a;">
+📱 WhatsApp
+</h3>
+
+<br>
+
+<p style="font-size:1.5rem;">
+618 153 0074
+</p>
+
+<br>
+
+<a href="https://wa.me/526181530074"
+target="_blank"
+class="btn btn-whatsapp">
+
+Enviar Mensaje
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Solicita Tu Cotización Hoy</h2>
+
+<p>
+Atención rápida y profesional.
+</p>
+
+<a href="https://wa.me/526181530074"
+target="_blank"
+class="btn btn-whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+Cotizar Ahora
+
+</a>
+
+</section>
+
+<footer>
+
+<img src="logo.png" alt="Logo">
+
+<h3>DESINFECCIÓN DE SISTEMAS DE AGUA</h3>
+
+<br>
+
+<p>📱 WhatsApp: 618 153 0074</p>
+
+</footer>
+
+<a href="https://wa.me/526181530074"
+target="_blank"
+class="whatsapp-float">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+<script>
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+
+});
+
+});
+
+document
+.querySelectorAll('.card,.gallery-item,.benefit,.contact-box')
+.forEach(el=>{
+
+el.classList.add('hidden');
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+  <body>
+
+<svg width="0" height="0" style="position:absolute">
+  <filter id="waterDistortion">
+
+    <feTurbulence
+      type="turbulence"
+      baseFrequency="0.015 0.03"
+      numOctaves="3"
+      seed="2"
+      result="noise">
+
+      <animate
+        attributeName="baseFrequency"
+        dur="12s"
+        values="
+        0.012 0.025;
+        0.018 0.035;
+        0.012 0.025"
+        repeatCount="indefinite"/>
+
+    </feTurbulence>
+
+    <feDisplacementMap
+      in="SourceGraphic"
+      in2="noise"
+      scale="20"
+      xChannelSelector="R"
+      yChannelSelector="G"/>
+
+  </filter>
+</svg>
+</html>
